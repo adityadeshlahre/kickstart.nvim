@@ -12,7 +12,7 @@ vim.keymap.set('n', '\\', '<Cmd>Neotree reveal<CR>', { desc = 'NeoTree reveal', 
 require('neo-tree').setup {
   window = {
     position = 'left',
-    width = 30,
+    width = 50,
     mappings = {
       ['\\'] = 'close_window',
     },
@@ -26,14 +26,14 @@ require('neo-tree').setup {
       hide_dotfiles = true,
       hide_gitignored = true,
       hide_by_name = {
-        'node_modules',
+        -- 'node_modules',
         '.DS_Store',
         'thumbs.db',
         '.nx',
         '.venv',
       },
       never_show = {
-        'node_modules',
+        -- 'node_modules',
         '.DS_Store',
         'thumbs.db',
         '.nx',
